@@ -4,6 +4,16 @@ import './Shows.css';
 const shows = [
   {
     month: "OCT",
+    day: "17",
+    title: "SIHINA RAATHRIYA - VERONA",
+    city: "VERONA",
+    venue: "PARCO OTTOCENTO, VIA BOSCOMANTICO (EX FORTE DI PARONA, 37139 VERONA VR",
+    availability: "AVAILABLE",
+    status: "book",
+    poster: "/images/verona.jpeg"
+  },
+  {
+    month: "OCT",
     day: "18",
     title: "SIHINA RAATHRIYA - MILANO",
     city: "MILAN",
@@ -11,6 +21,36 @@ const shows = [
     availability: "AVAILABLE",
     status: "book",
     poster: "/images/Milan.jpeg"
+  },
+  {
+    month: "OCT",
+    day: "23",
+    title: "SIHINA RAATHRIYA - PARIS",
+    city: "PARIS",
+    venue: "SALLE POLYVALENTE GKM, 93 RUE DE STALINGRAD 93100, MONTREUIL",
+    availability: "AVAILABLE",
+    status: "book",
+    poster: "/images/paris.jpeg"
+  },
+  {
+    month: "NOV",
+    day: "01",
+    title: "SIHINA RAATHRIYA - ROME",
+    city: "ROME",
+    venue: "HACIENDA ROMA, VIA DEI CLUNIACENSI, 68 - 00159 ROMA RM",
+    availability: "AVAILABLE",
+    status: "book",
+    poster: "/images/Rome.jpeg"
+  },
+  {
+    month: "NOV",
+    day: "07",
+    title: "SIHINA RAATHRIYA - BUCHAREST",
+    city: "BUCHAREST",
+    venue: "THE ROMAN ARENAS, ROMANIA",
+    availability: "AVAILABLE",
+    status: "book",
+    poster: "/images/bucharest.jpeg"
   }
 ];
 
