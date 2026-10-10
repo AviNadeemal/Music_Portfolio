@@ -20,7 +20,8 @@ const shows = [
     venue: "CAMPO SPORTIVO 'MILANESE CORVETTO' ,Via Fabio Massimo, 15, 20139 Milano",
     availability: "AVAILABLE",
     status: "book",
-    poster: "/images/Milan.jpeg"
+    poster: "/images/Milan.jpeg",
+    ticketLink: "https://www.ticketsms.it/event/The-Dream-Night-Milano-Madison-Music-Hall-Milano-18-10-2026"
   },
   {
     month: "OCT",
@@ -190,18 +191,15 @@ const Shows = () => {
                   </span>
                 </div>
 
-                {show.status === 'soldout' ? (
-                  <span className="font-label font-bold px-6 md:px-8 py-3 md:py-4 rounded-full text-xs tracking-widest uppercase border border-outline/30 text-outline">
-                    SOLD OUT
-                  </span>
-                ) : show.status === 'soon' ? (
-                  <span className="font-label font-bold px-6 md:px-8 py-3 md:py-4 rounded-full text-xs tracking-widest uppercase border border-secondary/30 text-secondary">
-                    COMING SOON
-                  </span>
-                ) : (
-                  <button className="animate-glow-btn bg-tertiary-container hover:bg-tertiary text-on-tertiary font-label font-bold px-5 sm:px-6 md:px-8 py-2.5 sm:py-3 md:py-4 rounded-full hover:scale-105 active:scale-95 text-xs tracking-widest uppercase transition-all duration-300 shrink-0">
+                {show.ticketLink && (
+                  <a
+                    href={show.ticketLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="animate-glow-btn bg-tertiary-container hover:bg-tertiary text-on-tertiary font-label font-bold px-5 sm:px-6 md:px-8 py-2.5 sm:py-3 md:py-4 rounded-full hover:scale-105 active:scale-95 text-xs tracking-widest uppercase transition-all duration-300 shrink-0 inline-block text-center"
+                  >
                     BOOK TICKETS
-                  </button>
+                  </a>
                 )}
               </div>
             </div>
