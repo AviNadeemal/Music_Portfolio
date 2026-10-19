@@ -4,16 +4,6 @@ import './Shows.css';
 const shows = [
   {
     month: "OCT",
-    day: "17",
-    title: "SIHINA RAATHRIYA - VERONA",
-    city: "VERONA",
-    venue: "PARCO OTTOCENTO, VIA BOSCOMANTICO (EX FORTE DI PARONA, 37139 VERONA VR",
-    availability: "AVAILABLE",
-    status: "book",
-    poster: "/images/verona.jpeg"
-  },
-  {
-    month: "OCT",
     day: "18",
     title: "SIHINA RAATHRIYA - MILANO",
     city: "MILAN",
@@ -32,6 +22,16 @@ const shows = [
     availability: "AVAILABLE",
     status: "book",
     poster: "/images/paris.jpeg"
+  },
+  {
+    month: "OCT",
+    day: "24",
+    title: "SIHINA RAATHRIYA - VERONA",
+    city: "VERONA",
+    venue: "PARCO OTTOCENTO, VIA BOSCOMANTICO (EX FORTE DI PARONA, 37139 VERONA VR",
+    availability: "AVAILABLE",
+    status: "book",
+    poster: "/images/verona.jpeg"
   },
   {
     month: "NOV",
