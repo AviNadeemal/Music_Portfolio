@@ -10,8 +10,9 @@ const videos = [
   { id: 5, title: "Me Hitha Ne Palu", subtitle: "Official Music Video • 2022", duration: "3:09", thumb: "/images/me_hitha_ne_palu.jpg", url: "https://youtu.be/n2ayhLdwo2Y?si=bV8-NDf0_LNtRUAV" },
   { id: 7, title: "Pe sina", subtitle: "Official Music Video • 2025", duration: "3:48", thumb: "/images/pe_sina.jpeg", url: "https://youtu.be/PLj4JiHVFFU?si=mpNzmgnNxqwUqcYx" },
   { id: 8, title: "Numba Dun Adare", subtitle: "Official Music Video • 2026", duration: "4:16", thumb: "/images/Official.png", url: "https://youtu.be/3y8NtIx2hVg?si=3o9VDeT5mzBCWJny" },
-  { id: 9, title: "Niwee Giya Atheethe", subtitle: "Official Music Video • 2026", duration: "3:11", badge: "NEW RELEASE", thumb: "/images/Niwee Giya Atheethe.jpeg", url: "https://youtu.be/NJCbhicn9tQ?si=4-gVUv_Txa4v4u_E" },
-  { id: 10, title: "Me Hitha Na Palu", subtitle: "Alokana • 2026", duration: "3:09", thumb: "/images/alokana.png", url: "https://youtu.be/Nalgm4gi8IE?si=uksParFpWj5mSSZI" }
+  { id: 9, title: "Niwee Giya Atheethe", subtitle: "Official Music Video • 2026", duration: "3:11", thumb: "/images/Niwee Giya Atheethe.jpeg", url: "https://youtu.be/NJCbhicn9tQ?si=4-gVUv_Txa4v4u_E" },
+  { id: 10, title: "Me Hitha Na Palu", subtitle: "Alokana • 2026", duration: "3:09", thumb: "/images/alokana.png", url: "https://youtu.be/Nalgm4gi8IE?si=uksParFpWj5mSSZI" },
+  { id: 11, title: "Sithala Wehi Bidu" , subtitle: "Official Music Video • 2026",duration:"4:00",badge: "NEW RELEASE",thumb:"/images/sithala_wehi.jpeg" , url:"https://youtu.be/fyiPgK-70dI?si=loftI8nK223S7TTZ"}
 ];
 
 // Constants for 3D Coverflow Calculation
